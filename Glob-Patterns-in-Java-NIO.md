@@ -1,5 +1,3 @@
-# Glob Patterns in Java NIO
-
 This project relies on the **Java NIO `PathMatcher` with `glob:` syntax**.  
 Although glob patterns are widely used across tools (Bash, Ant, gitignore, etc.), there is **no single universal specification**.  
 The `glob:` implementation in Java NIO follows its own rules, which are important to understand.
