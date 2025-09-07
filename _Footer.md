@@ -1,5 +1,3 @@
----
-
 ## If this information was helpful
 
 If these notes saved you time or clarified things, please don’t hesitate to give something back:
