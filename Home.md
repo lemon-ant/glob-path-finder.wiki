@@ -1,3 +1,5 @@
+# GlobPathFinder Wiki
+
 Welcome to the **GlobPathFinder** Wiki 👋
 
 This Wiki collects additional notes and clarifications that don’t quite fit into the README but may be useful for users.
